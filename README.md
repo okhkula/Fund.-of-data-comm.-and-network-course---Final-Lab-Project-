@@ -28,7 +28,7 @@ Final project for **INT205 Fundamentals of Data Communications and Networking** 
 
 ## 🔗 Related
 
-- [Course lab sheets](https://github.com/okhkula/Fund.-of-data-comm.-and-network)
+- [Course lab sheets](https://github.com/okhkula/networking-labs)
 
 ## 📄 License
 
