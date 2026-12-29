@@ -6,6 +6,8 @@ Final project for **INT205 Fundamentals of Data Communications and Networking** 
 
 ## 🧩 The design
 
+![Network topology with four routers, switches and PCs](images/topology.png)
+
 - Address space `10.102.127.0` split into **6 subnets** with a **/27** mask (`255.255.255.224`), 30 usable hosts each
 - **4 routers** (R0–R3) linked over serial connections, with switches and PCs on the LAN segments
 - Full addressing plan for every router, switch and PC interface
@@ -21,12 +23,8 @@ Final project for **INT205 Fundamentals of Data Communications and Networking** 
 
 ## 📁 Contents
 
-[`Bibi-Version-2.zip`](Bibi-Version-2.zip) contains:
-
-- the Packet Tracer topology (`.pkt`)
-- the project report with the subnet and addressing tables (`.docx`)
-
-Unzip it and open the `.pkt` file with [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer).
+- [`network-design-report.pdf`](network-design-report.pdf): project report with the subnet and addressing tables ([Word version](network-design-report.docx))
+- [`network-design.pkt`](network-design.pkt): the network topology; open it with [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer)
 
 ## 🔗 Related
 
